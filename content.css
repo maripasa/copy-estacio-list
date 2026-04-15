@@ -1,0 +1,23 @@
+.copy-estacio-button {
+  position: fixed;
+  top: 72px;
+  right: 72px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 999px;
+  border: 2px solid #14b8a6;
+  background: white;
+  color: black;
+  z-index: 2147483647;
+  cursor: pointer;
+}
+
+.copy-estacio-button svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
