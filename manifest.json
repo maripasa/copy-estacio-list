@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "copy-estacio-list",
+  "name": "Copiar Exercícios da Estácio EAD",
   "version": "0.0.1",
   "content_scripts": [
     {
